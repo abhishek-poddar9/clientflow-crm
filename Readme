@@ -1,0 +1,70 @@
+# ClientFlow CRM - Full Stack Lead Management & Demo Booking System
+
+ClientFlow CRM is a full-stack CRM web application built to manage demo requests and business leads.  
+The website allows users to explore different industry categories, view business products/apps, and submit demo requests.  
+The admin can log in to a secure dashboard to view, search, filter, update, and delete submitted leads.
+
+---
+
+## Features
+
+- Responsive landing page for CRM/business app services
+- Industry category and product/app selection
+- Demo booking form with frontend validation
+- Lead data stored in MongoDB database
+- Admin login system
+- Protected admin dashboard
+- View all submitted demo requests
+- Search and filter leads
+- Update lead status
+- Delete unwanted leads
+- REST API integration between frontend and backend
+
+---
+
+## Tech Stack Used
+
+### Frontend
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- JSX
+- Vite
+- Axios
+- React Router DOM
+
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- CORS
+- dotenv
+
+### Tools
+- VS Code
+- MongoDB Atlas
+- Postman
+- Git & GitHub
+
+---
+
+## Project Modules
+
+### User Side
+Users can:
+- Visit the CRM website
+- Explore industry categories
+- View related business products/apps
+- Select a service
+- Fill and submit the demo request form
+
+### Admin Side
+Admin can:
+- Login using admin credentials
+- View all demo requests
+- Search leads by name, phone, email, company, category, or service
+- Filter leads by status
+- Update lead status
+- Delete leads
